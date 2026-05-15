@@ -1,0 +1,10 @@
+com\ecommerce\api\service\ProductService.class
+com\ecommerce\api\EcommerceApiApplication.class
+com\ecommerce\api\repository\ProductRepository.class
+com\ecommerce\api\exception\ApiError.class
+com\ecommerce\api\config\DataLoader.class
+com\ecommerce\api\exception\ProductNotFoundException.class
+com\ecommerce\api\controller\ProductController.class
+com\ecommerce\api\config\OpenApiConfig.class
+com\ecommerce\api\entity\Product.class
+com\ecommerce\api\exception\GlobalExceptionHandler.class
